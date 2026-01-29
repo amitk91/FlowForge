@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\FlowForge.Auth.Domain\FlowForge.Auth.Domain.csproj" />
+    <ProjectReference Include="..\..\..\shared\FlowForge.Shared.Domain\FlowForge.Shared.Domain.csproj" />
+    <ProjectReference Include="..\..\..\shared\FlowForge.Shared.Contracts\FlowForge.Shared.Contracts.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>
